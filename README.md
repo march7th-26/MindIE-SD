@@ -67,7 +67,7 @@ pip install mindiesd
 
 MindIE SD 架构和关键特性详见[架构介绍](docs/zh/architecture.md)。
 
-![MindIE SD架构图](https://raw.gitcode.com/Ascend/MindIE-SD/raw/dev/docs/figures/architecture_overview.png)
+![MindIE SD架构图](docs/figures/architecture_overview.png)
 
 ## ⚡️ 快速入门
 
